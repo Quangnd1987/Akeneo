@@ -1,0 +1,7 @@
+services:
+    acme.erp_sync.service:
+        class: Acme\Bundle\ErpSyncBundle\Service\ErpSyncService
+        arguments:
+            - '@pim_catalog.repository.product'
+            - '@pim_catalog.builder.product'
+            - '@pim_catalog.saver.product'

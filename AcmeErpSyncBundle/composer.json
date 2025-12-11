@@ -1,0 +1,8 @@
+{
+    "name": "acme/erp-sync-bundle",
+    "description": "Akeneo bundle: add ERP sync button on product grid",
+    "type": "symfony-bundle",
+    "autoload": {
+        "psr-4": { "Acme\\Bundle\\ErpSyncBundle\\": "" }
+    }
+}

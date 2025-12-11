@@ -1,0 +1,4 @@
+acme_erp_sync_pull:
+    path: /erp-sync/pull-products
+    defaults: { _controller: AcmeErpSyncBundle:Sync:pull }
+    methods: [GET]

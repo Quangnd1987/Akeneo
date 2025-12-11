@@ -1,0 +1,6 @@
+extensions:
+    acme-erp-sync-btn:
+        module: acme/js/erp-sync-button
+        parent: pim-product-index-toolbar
+        targetZone: toolbar
+        position: 120
